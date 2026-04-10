@@ -52,7 +52,7 @@ export default function GroceryListApp() {
     <div className="min-h-screen bg-gray-100 p-6 flex justify-center">
       <div className="w-full max-w-2xl bg-white rounded-3xl shadow-xl p-6">
         <h1 className="text-3xl font-bold mb-6 text-black">
-          CheckNumber
+          Grocery List
         </h1>
 
         <div className="flex gap-3 mb-6">
@@ -60,6 +60,7 @@ export default function GroceryListApp() {
             type="text"
             value={input}
             onChange={(e) => setInput(e.target.value)}
+            onKeyDown={(e)=> e.key === "Enter" && addItem()}
             placeholder="Add grocery item..."
             className="flex-1 border rounded-2xl px-4 py-3 text-black"
           />
